@@ -1,0 +1,43 @@
+name: Sync update manifest
+
+# The Android updater reads the GitHub Releases API first and falls back to
+# v1/update.json when that API is blocked or rate-limited. Regenerate the
+# fallback from the newest stable Git-think/MeloX-Android release so it never
+# points at an old version (and never keeps a digest for a replaced APK).
+
+on:
+  schedule:
+    - cron: "23 */6 * * *" # every 6 hours, offset from the latest.json sync
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-update-manifest
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Regenerate v1/update.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/sync_update_manifest.py
+
+      - name: Commit change
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- v1/update.json; then
+            echo "Update manifest already current."
+            exit 0
+          fi
+          git add v1/update.json
+          git commit -m "chore: sync update manifest from latest release"
+          git push

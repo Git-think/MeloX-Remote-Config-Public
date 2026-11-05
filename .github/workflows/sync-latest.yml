@@ -4,8 +4,8 @@ name: Sync latest.json from upstream
 # lladlam/MeloX-Remote-Config-Public byte for byte: latest.json is an ECDSA
 # signed envelope, so it must never be edited here — a byte-identical copy
 # keeps verifying against the key pinned inside the app. v1/update.json is
-# deliberately NOT synced: it is maintained by this fork and points at
-# Git-think/MeloX-Android releases.
+# deliberately NOT synced: it is regenerated from the latest fork release by
+# sync-update-manifest.yml.
 
 on:
   schedule:

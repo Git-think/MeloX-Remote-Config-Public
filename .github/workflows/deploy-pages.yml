@@ -3,6 +3,11 @@ name: Deploy signed configuration
 on:
   push:
     branches: [main]
+  workflow_run:
+    # GITHUB_TOKEN pushes made by the sync workflows do not trigger `push`
+    # workflows, so deploy after those runs explicitly.
+    workflows: ["Sync latest.json from upstream", "Sync update manifest"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -16,6 +21,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -23,6 +29,8 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .

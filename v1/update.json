@@ -1,10 +1,10 @@
 {
-  "version": "0.6.2",
-  "name": "MeloX Android 0.6.2",
-  "notes": "上游 0.6.2 正式版：共享元素转场、多语言补齐、YouTube Music / Spotify / Jellyfin 与播放器稳定性修复；本 fork 版另含 CHKSZ API Base URL 自定义与界面标签更新。",
-  "pageUrl": "https://github.com/Git-think/MeloX-Android/releases/tag/0.6.2",
-  "apkUrl": "https://github.com/Git-think/MeloX-Android/releases/download/0.6.2/MeloX-Android-0.6.2.apk",
-  "apkName": "MeloX-Android-0.6.2.apk",
-  "publishedAt": "2026-10-10T16:28:24Z",
-  "sha256": "922b9aa228c660796a2ddb0eb1c920e87492615836e0837a5c7768f27cd343a0"
+  "version": "0.7.1",
+  "name": "MeloX Android 0.7.1",
+  "notes": "MeloX Android 0.7.1：已同步上游更新，包含本 fork 的第三方音源与播放修复。",
+  "pageUrl": "https://github.com/Git-think/MeloX-Android/releases/tag/0.7.1",
+  "apkUrl": "https://github.com/Git-think/MeloX-Android/releases/download/0.7.1/MeloX-Android-0.7.1.apk",
+  "apkName": "MeloX-Android-0.7.1.apk",
+  "publishedAt": "2026-10-27T22:40:07Z",
+  "sha256": "a20ba6d0c04a8df7438e8fe9329e6a7ec38c4e2110e9a700df24d39475998e18"
 }
