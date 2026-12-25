@@ -1,10 +1,10 @@
 {
-  "version": "0.7.5",
-  "name": "MeloX Android 0.7.5",
-  "notes": "MeloX Android 0.7.5：已同步上游更新，包含本 fork 的第三方音源与播放修复。",
-  "pageUrl": "https://github.com/Git-think/MeloX-Android/releases/tag/0.7.5",
-  "apkUrl": "https://github.com/Git-think/MeloX-Android/releases/download/0.7.5/MeloX-Android-0.7.5.apk",
-  "apkName": "MeloX-Android-0.7.5.apk",
-  "publishedAt": "2026-11-17T21:21:24Z",
-  "sha256": "9fe662a77277e97720dcddb36119ea21bb9a63edbcf00f00a60cd0d316dc4a92"
+  "version": "0.8.1",
+  "name": "MeloX Android 0.8.1",
+  "notes": "MeloX Android 0.8.1：已同步上游更新，包含本 fork 的第三方音源与播放修复。",
+  "pageUrl": "https://github.com/Git-think/MeloX-Android/releases/tag/0.8.1",
+  "apkUrl": "https://github.com/Git-think/MeloX-Android/releases/download/0.8.1/MeloX-Android-0.8.1.apk",
+  "apkName": "MeloX-Android-0.8.1.apk",
+  "publishedAt": "2026-12-25T18:08:23Z",
+  "sha256": "f468a1e575257640d6f9b1c773dfbe9429940b356004f1a83b811c4a2b06fcc3"
 }
